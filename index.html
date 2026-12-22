@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lina Mbarek - Portfolio</title>
+<meta name="description" content="Portfolio de Lina Mbarek, étudiante en informatique à l'ISIMG : stages, projets web, mobile et cloud. À la recherche d'un stage PFE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Navigation principale"><div><b><a href="#accueil">Lina Mbarek</a></b>
+<span><a href="#stages">Stages</a><a href="#projets">Projets</a><a href="#profil">Profil</a><a href="#contact">Contact</a></span></div></nav>
+
+<header id="accueil" class="band plum hero"><div>
+<div>
+<h1>Je cherche un stage PFE en développement web, mobile ou logiciel</h1>
+<p>Je m'appelle Lina Mbarek, je suis étudiante en 3ème année de Licence en Informatique à l'ISIMG, à Gabès. J'ai réalisé deux stages en entreprise et plusieurs projets en Java, PHP et JavaScript.</p>
+<div class="btns"><a href="#projets">Voir mes projets</a><a href="Lina_Mbarek_CV.pdf">Télécharger mon CV</a><a href="https://github.com/mbareklina21-eng">GitHub</a><a href="https://www.linkedin.com/in/lina-mbarek-824173386">LinkedIn</a></div>
+</div>
+<div class="stage">
+<img class="a" src="images/chantiers.webp" width="1280" height="800" alt="Tableau de bord de la plateforme de gestion de chantiers">
+<img class="b" src="images/skillswap.webp" width="1280" height="800" alt="Page des offres de SkillSwap">
+<img class="me" src="images/lina.jpg" width="400" height="400" alt="Portrait de Lina Mbarek">
+</div>
+</div></header>
+
+<main>
+<section id="stages" class="band">
+<h2>Deux stages, deux applications web</h2>
+<article class="job"><div>
+<p class="role">Stage technique, G.A.IN.A, août 2026</p>
+<h3>Plateforme de gestion de chantiers</h3>
+<p>Une application pour suivre les chantiers d'une entreprise de construction au même endroit.</p>
+<ul><li>Chantiers, tâches, matériel, stock, budgets et employés</li><li>Droits d'accès différents selon 4 rôles</li><li>Protection CSRF et blocage du compte après plusieurs échecs de connexion</li></ul>
+<p class="tech">PHP, MySQL, Bootstrap</p>
+<p><a href="https://github.com/mbareklina21-eng/construction-management-platform">Code de la plateforme</a></p>
+</div><div class="shots"><img src="images/chantiers.webp" width="1280" height="800" alt="Tableau de bord des chantiers"><img class="second" src="images/chantiers-budget.webp" width="1280" height="800" alt="Suivi du budget d'un chantier" loading="lazy"></div></article>
+<article class="job"><div>
+<p class="role">Stage d'initiation, Attijari Bank, juin-juillet 2026</p>
+<h3>MyBank, banque en ligne</h3>
+<p>Une application où un client gère son compte, ses virements et son budget.</p>
+<ul><li>Virements immédiats et programmés, paiement de factures</li><li>Budget mensuel et prévision du solde</li><li>Virements en transaction : l'argent n'est jamais débité sans être crédité</li></ul>
+<p class="tech">PHP, MySQL, JavaScript, Chart.js</p>
+<p><a href="https://github.com/mbareklina21-eng/mybank-online-banking">Code de MyBank</a></p>
+</div><div class="shots"><img src="images/mybank.webp" width="1280" height="800" alt="Tableau de bord de MyBank" loading="lazy"><img class="second" src="images/mybank-virement.webp" width="1280" height="800" alt="Formulaire de virement de MyBank" loading="lazy"></div></article>
+</section>
+
+<section id="projets" class="band pale">
+<h2>Projets académiques et personnels</h2>
+<article class="job"><div>
+<h3>SkillSwap, banque de temps entre étudiants</h3>
+<p>Une heure enseignée rapporte un crédit, une heure apprise en coûte un. Les crédits déjà engagés ne peuvent pas être dépensés deux fois.</p>
+<ul><li>API REST documentée avec Swagger</li><li>9 tests d'intégration et une collection Postman</li><li>Une page web et un client Python qui utilisent l'API</li></ul>
+<p class="tech">Java, Spring Boot, JUnit, Postman</p>
+<p><a href="https://github.com/mbareklina21-eng/skillswap">Code de SkillSwap</a></p>
+</div><div class="shots"><img src="images/skillswap.webp" width="1280" height="800" alt="Liste des offres de SkillSwap" loading="lazy"><img class="second" src="images/skillswap-swagger.webp" width="1280" height="800" alt="Documentation Swagger de l'API SkillSwap" loading="lazy"></div></article>
+<article class="job"><div>
+<h3>DiplomeChain, diplômes vérifiables</h3>
+<p>L'empreinte SHA-256 de chaque diplôme est enregistrée sur le réseau Hedera. Un recruteur peut ainsi vérifier qu'il est authentique ou qu'il a été révoqué.</p>
+<p class="tech">Node.js, Hedera Consensus Service</p>
+<p><a href="https://github.com/mbareklina21-eng/verification-diplomes-hedera">Code de DiplomeChain</a></p>
+</div><div class="shots"><img src="images/diplomechain.webp" width="1280" height="800" alt="Vérification d'un diplôme authentique" loading="lazy"><img class="second" src="images/diplomechain-revoque.webp" width="1280" height="800" alt="Vérification d'un diplôme révoqué" loading="lazy"></div></article>
+<article class="job"><div>
+<h3>Mini datacenter virtuel</h3>
+<p>Trois machines Ubuntu dans deux réseaux, reliées par un routeur Linux que j'ai configuré avec du NAT. Des snapshots et des clones complètent l'installation, avec une page web servie par Nginx dans Docker.</p>
+<p class="tech">VirtualBox, Linux, iptables, Docker</p>
+<p><a href="https://github.com/mbareklina21-eng/virtualbox-mini-datacenter">Scripts du mini datacenter</a></p>
+</div><div class="shots term"><figure><img src="images/ping-failure.webp" width="660" height="171" alt="Terminal : ping sans réponse" loading="lazy"><figcaption>Routage coupé : la machine ne répond plus</figcaption></figure><figure><img src="images/ping-restored.webp" width="620" height="235" alt="Terminal : ping avec réponses" loading="lazy"><figcaption>Routage rétabli : la connexion revient</figcaption></figure></div></article>
+<div class="three others">
+<div><h3>SmartSchool, application Android</h3><p>Les enseignants saisissent notes, absences et devoirs. Les élèves les consultent avec leur emploi du temps.</p><p class="tech">Java, Android Studio, SQLite</p><p><a href="https://github.com/mbareklina21-eng/smartschool-android">Code de SmartSchool</a></p></div>
+<div><h3>Gestion des stages PFE</h3><p>Les entreprises publient des offres et les étudiants y postulent, avec authentification JWT et un accès par rôle.</p><p class="tech">Angular, Node.js, Express, SQLite</p><p><a href="https://github.com/mbareklina21-eng/gestion-stages-pfe">Code de la gestion des stages</a></p></div>
+<div><h3>Prédiction de maladies cardiaques</h3><p>Classification de 302 patients avec l'algorithme KNN : 80,3 % de bonnes réponses sur les données de test.</p><p class="tech">Python, scikit-learn, pandas</p></div>
+</div>
+<div class="others"><h3>Autres réalisations</h3><ul class="plain"><li>Application de résumé de cours avec Electron.js</li><li>Site e-commerce de vêtements en PHP</li><li>Base de données de tournois de tennis avec Oracle et PL/SQL</li></ul></div>
+</section>
+
+<section id="profil" class="band">
+<h2>Compétences techniques</h2>
+<dl><dt>Langages</dt><dd>Java, Python, JavaScript, PHP, C++, PL/SQL</dd>
+<dt>Web</dt><dd>HTML5, CSS3, Bootstrap, Angular, Node.js, Spring Boot, API REST</dd>
+<dt>Mobile et desktop</dt><dd>Android Studio, Electron.js</dd>
+<dt>Bases de données</dt><dd>MySQL, Oracle Database, SQLite</dd>
+<dt>Outils</dt><dd>Git, GitHub, Postman, Linux, VirtualBox, Docker (notions)</dd></dl>
+</section>
+
+<section class="band pale"><div class="two">
+<div><h2>Formation et langues</h2>
+<p><b>Licence en Science Informatique</b>, 3ème année (2026-2027)<br>Institut Supérieur d'Informatique et de Multimédia de Gabès (ISIMG)</p>
+<p>Au programme cette année : cloud et Big Data, services web, réalité virtuelle et augmentée, sécurité web, Machine Learning.</p>
+<p><b>Langues</b> : arabe (langue maternelle), français (C1), anglais (B2)</p></div>
+<div><h2>Certifications</h2>
+<ul class="plain"><li>Hedera Certified Developer Associate (HCDA)</li><li>Hedera Certified Foundation (HCF)</li><li>Hedera Business Foundation (HBF)</li><li>Scrum Fundamentals Certified</li></ul></div>
+</div></section>
+</main>
+
+<footer id="contact" class="band plum contact">
+<h2>Parlons de votre projet de stage</h2>
+<p>Je suis basée à Gabès, en Tunisie. Écrivez-moi par email ou sur LinkedIn.</p>
+<div class="btns"><a href="mailto:mbarek.lina21@gmail.com">mbarek.lina21@gmail.com</a><a href="https://www.linkedin.com/in/lina-mbarek-824173386">LinkedIn</a><a href="https://github.com/mbareklina21-eng">GitHub</a></div>
+</footer>
+</body>
+</html>
